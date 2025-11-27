@@ -1,0 +1,3 @@
+web3==7.6.0
+python-dotenv==1.0.1
+eth-typing==5.1.0

@@ -1,0 +1,14 @@
+# Archivos de entorno y claves (NUNCA SUBIR)
+.env
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Entorno Virtual
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
